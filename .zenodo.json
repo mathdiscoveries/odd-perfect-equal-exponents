@@ -1,0 +1,68 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "Odd Perfect Numbers: Equal Non-Special Exponents for Every Odd Prime 3 <= r <= 83",
+  "description": "Companion paper, verification archive, and prior-work search logs: https://mathdiscoveries.org/results/odd-perfect-equal-exponents. Unconditional Lean 4 (v4.35.0) + Mathlib formalization proving Theorems 1 and 2 in full: for every odd prime r >= 3, r is never the special prime (notSpecial_of_prime, implied by Kanold 1941); and no odd perfect number has equal non-special exponents r - 1 for any of the 22 odd primes 3 <= r <= 83 (re-proving 9 classical cases and treating 13 others, including five attempted by Cohen and Williams 1985). Standard axioms only, zero sorry, zero native_decide. Main results: 2 of 3 in pure-kernel Lean 4 (67%, both compared in Palomar: Theorem 1 and Theorem 2 for all 22 odd primes 3 <= r <= 83; 1 of 3 certificate-only, Theorem 3 for 16 primes 89 <= r <= 167 via 16.3 MB of factor-tree certificates; 0 written-only). Abstract claims: 2 of 3 in pure-kernel Lean 4 (67%), 1 by certificate only. Generated and checked by AI research agents built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "formalized mathematics",
+    "theorem proving",
+    "odd perfect numbers",
+    "number theory",
+    "math.NT",
+    "MSC 2020: 11A25",
+    "MSC 2020: 11Y70"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/odd-perfect-equal-exponents",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://doi.org/10.1080/00150517.1985.12429857",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1080/00150517.1975.12430680",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1515/crll.1941.183.98",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1090/S0002-9939-1972-0292740-5",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.4064/cm103-2-13",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "arXiv:1512.01270",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "arXiv:2312.17059",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI research agents built and directed by Tyler B. Hughes."
+}

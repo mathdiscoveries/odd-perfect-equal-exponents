@@ -4,6 +4,7 @@
   "theorem_names": [
     "OpnChallenge.notSpecial_of_prime",
     "OpnChallenge.no_odd_perfect_equal_exponents_all_primes_le_73",
+    "OpnChallenge.no_odd_perfect_equal_exponents_all_primes_le_83",
     "OpnChallenge.perfect_six",
     "OpnChallenge.equalExponents_3_2205",
     "OpnChallenge.equalExponents_19_1937102445"

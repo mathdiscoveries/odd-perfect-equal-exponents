@@ -1,22 +1,28 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
 module
 
 public import Mathlib.NumberTheory.Divisors
 public import Mathlib.Data.Nat.Factorization.Basic
 
 /-!
-# Palomar Challenge: Equal-Exponent Odd Perfect Numbers for Every Odd Prime `3 ≤ r ≤ 73`
+# Palomar Challenge: Equal-Exponent Odd Perfect Numbers for Every Odd Prime `3 ≤ r ≤ 83`
 
 An odd perfect number `N` has equal non-special exponents `r - 1` (`EqualExponents r N`)
 when there exists a prime `π` such that every prime `q ∣ N` with `q ≠ π` satisfies
 `N.factorization q = r - 1`.
 
 This challenge states:
-1. `notSpecial_of_prime` (Kanold's theorem): for every odd prime `r ≥ 3`, in any
-   odd perfect number whose prime exponents are each odd or equal to `r - 1`, the
-   prime `r` cannot have an odd exponent.
-2. `no_odd_perfect_equal_exponents_all_primes_le_73`: for **every** odd prime
-   `3 ≤ r ≤ 73` (all 20 odd primes, `1 ≤ β ≤ 36` where `r = 2β + 1`), there is no
-   odd perfect number with `EqualExponents r N`.
+1. `notSpecial_of_prime` (Theorem 1 of the companion paper, implied by Kanold's 1941
+   congruence): for every odd prime `r ≥ 3`, in any odd perfect number whose prime
+   exponents are each odd or equal to `r - 1`, the prime `r` cannot have an odd exponent.
+2. `no_odd_perfect_equal_exponents_all_primes_le_73` (retained from v1/v2) and
+   `no_odd_perfect_equal_exponents_all_primes_le_83` (Theorem 2 of the companion paper
+   in full): for **every** odd prime `3 ≤ r ≤ 83` (all 22 odd primes, `1 ≤ β ≤ 41`
+   where `r = 2β + 1`), there is no odd perfect number with `EqualExponents r N`.
 3. Non-vacuity sanity checks (`perfect_six`, `equalExponents_3_2205`,
    `equalExponents_19_1937102445`).
 -/
@@ -47,6 +53,13 @@ theorem notSpecial_of_prime {r : ℕ} (hr : r.Prime) (hr3 : 3 ≤ r) :
 prime `3 ≤ r ≤ 73` (all 20 odd primes through `r = 73`, i.e., `β ≤ 36`). -/
 theorem no_odd_perfect_equal_exponents_all_primes_le_73
     (r : ℕ) (hr : r.Prime) (h3 : 3 ≤ r) (h73 : r ≤ 73) :
+    ¬ ∃ N : ℕ, Odd N ∧ N.Perfect ∧ EqualExponents r N := by
+  sorry
+
+/-- No odd perfect number has equal non-special exponents `r - 1` for any odd
+prime `3 ≤ r ≤ 83` (all 22 odd primes through `r = 83`, i.e., `β ≤ 41`). -/
+theorem no_odd_perfect_equal_exponents_all_primes_le_83
+    (r : ℕ) (hr : r.Prime) (h3 : 3 ≤ r) (h83 : r ≤ 83) :
     ¬ ∃ N : ℕ, Odd N ∧ N.Perfect ∧ EqualExponents r N := by
   sorry
 
