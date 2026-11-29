@@ -6,8 +6,10 @@ Unconditional Lean 4 (`v4.35.0`) + Mathlib formalization ruling out odd perfect
 numbers $N = \pi^\alpha q_1^{r-1} \cdots q_t^{r-1}$ with equal non-special
 exponents $r - 1$ (`2β = r - 1`) for **every odd prime $3 \le r \le 83$**
 (all 22 odd primes, $1 \le \beta \le 41$), together with Theorem 1 of the
-companion paper, implied by Kanold's 1941 congruence, that $r$ cannot be the
-special prime (`notSpecial_of_prime`) for every odd prime $r \ge 3$.
+companion paper (implied by Kanold's 1941 congruence): for every odd prime
+$r \ge 3$, in an odd perfect number whose prime exponents are each odd or equal
+to $r - 1$, the prime $r$ does not have an odd exponent, so $r$ is not the
+special prime of a number of this shape (`notSpecial_of_prime`).
 
 This covers all 9 prime cases through $r = 83$ excluded in earlier work
 (Steuerwald 1937, Kanold 1941, McDaniel 1970, Hagis–McDaniel 1972,

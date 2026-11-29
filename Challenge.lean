@@ -44,7 +44,8 @@ def NotSpecial (r : ℕ) : Prop :=
       Odd (N.factorization q) ∨ N.factorization q = r - 1) →
     ¬ Odd (N.factorization r)
 
-/-- For every odd prime `r ≥ 3`, `r` cannot be the special prime. -/
+/-- For every odd prime `r ≥ 3`, `r` is not the special prime of an odd
+perfect number whose prime exponents are each odd or `r - 1`. -/
 theorem notSpecial_of_prime {r : ℕ} (hr : r.Prime) (hr3 : 3 ≤ r) :
     NotSpecial r := by
   sorry

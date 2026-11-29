@@ -10,14 +10,14 @@ public import Opn.LemmaCb
 public import Opn.Euler
 
 /-
-The cited fact of L2, proved for every odd prime r (`next-target-1.md`,
-section 1): in an odd perfect number whose every prime has an odd
-exponent or the exponent r − 1, the prime r does not have an odd
-exponent. This is `NotSpecial r` of `TheoremG.lean`. Cohen and Williams
-(1985, p. 71, fact (iii)) state it as "p ≠ r" for the special prime p,
-citing Kanold (1941). The proof here is not Kanold's, which was not
-read. It is a congruence: remove every factor r from both sides of
-σ(N) = 2N. Modulo r the left side is then 1 and the right side 2.
+Theorem 1 of the companion paper, proved for every odd prime r: in an odd
+perfect number whose every prime has an odd exponent or the exponent r − 1,
+the prime r does not have an odd exponent. This is `NotSpecial r` of
+`TheoremG.lean`. Cohen and Williams (1985, p. 71, fact (iii)) state it as
+"p ≠ r" for the special prime p, citing Kanold (1941, Section IV). The proof
+here is a direct congruence argument, not Kanold's: remove every factor r
+from both sides of σ(N) = 2N. Modulo r the left side is then 1 and the right
+side 2.
 
 - `ordCompl[r] x` is x with every factor r removed (Mathlib's notation).
 - If q ≡ 1 (mod r) and r is odd, then Φ(q) = 1 + q + ⋯ + q^(r−1)
