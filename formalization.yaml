@@ -14,8 +14,7 @@ project:
     compared in Palomar: Theorem 1 and Theorem 2 across all 22 odd primes
     3 <= r <= 83; 1 of 3 certificate-only, Theorem 3 for 16 primes
     89 <= r <= 167 via 16.3 MB of factor-tree certificates; 0 written-only).
-    Abstract claims: 2 of 3 (67%). Generated and checked by AI research agents
-    built and directed by Tyler B. Hughes. No human mathematician has yet
+    Abstract claims: 2 of 3 (67%). Generated and checked by AI research agents. No human mathematician has yet
     refereed the proof. The companion paper and verification archive are
     available at
     https://mathdiscoveries.org/results/odd-perfect-equal-exponents.
