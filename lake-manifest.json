@@ -111,7 +111,7 @@
    "configFile": "lakefile.toml"
   }
  ],
- "name": "CheeseCut",
+ "name": "Opn",
  "lakeDir": ".lake",
  "fixedToolchain": false
 }

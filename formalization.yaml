@@ -2,22 +2,24 @@
 version: "v0.4"
 
 project:
-  name: "Odd Perfect Numbers: Equal Non-Special Exponents for Every Odd Prime 3 <= r <= 83"
+  name: "Odd Perfect Numbers: Equal Non-Special Exponents for Every Odd Prime 3 <= r <= 167"
   description: >-
-    Unconditional Lean 4 + Mathlib formalization proving Theorems 1 and 2 in
-    full: for every odd prime r >= 3, r is not the special prime of any odd
-    perfect number whose prime exponents are each odd or r - 1 (implied by
-    Kanold 1941); and no odd perfect number has equal non-special exponents
-    r - 1 for any of the 22 odd primes 3 <= r <= 83 (re-proving 9 classical
-    cases and treating 13 others, including five attempted by Cohen and
-    Williams 1985). Main results: 2 of 3 in pure-kernel Lean 4 (67%, both
-    compared in Palomar: Theorem 1 and Theorem 2 across all 22 odd primes
-    3 <= r <= 83; 1 of 3 certificate-only, Theorem 3 for 16 primes
-    89 <= r <= 167 via 16.3 MB of factor-tree certificates; 0 written-only).
-    Abstract claims: 2 of 3 (67%). Generated and checked by AI systems. No human mathematician has yet
-    refereed the proof. The companion paper and verification archive are
-    available at
-    https://mathdiscoveries.org/results/odd-perfect-equal-exponents.
+    Pure-kernel Lean 4 + Mathlib formalization of Theorems 1-3: for every odd
+    prime r >= 3, r is not the special prime of an odd perfect number whose
+    prime exponents are each odd or r - 1 (implied by Kanold 1941); and no odd
+    perfect number has equal non-special exponents r - 1 for any of the 38 odd
+    primes 3 <= r <= 167 (1 <= beta <= 83, re-proving 9 classical cases and
+    excluding 29 others, including all five Cohen-Williams 1985 attempts and
+    16 primes 89 <= r <= 167). Main results: 3 of 3 numbered paper theorems
+    in pure-kernel Lean 4 (plus the separately compared unified corollary
+    combining Theorems 2-3; prime-parameter hypotheses of Theorems 2-3
+    witnessed at r = 79, 89 and separate examples witness perfectness and
+    equal exponents, while Theorem 1's hypotheses remain conditional on a
+    counterexample to OpnChallenge.NoOddPerfectOddOrEqualPrimePred; 0
+    certificate-only; 0 written-only). Abstract claims: 3 of 3 in Lean 4.
+    Generated and checked by AI systems. No human mathematician has yet
+    refereed the proof.
+    https://mathdiscoveries.org/results/odd-perfect-equal-exponents
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -29,6 +31,31 @@ classification:
   msc2020: ["11A25", "11Y70"]
 
 sources:
+  - title: "Odd Perfect Numbers with Equal Non-Special Exponents r - 1: Exclusion for Every Odd Prime r <= 167 in Lean 4"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://doi.org/10.5281/zenodo.24673269"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.24673269"
+    relationship: formalizes
+    author_endorsement: participated
+    note: >-
+      The companion paper. It states and proves in writing every compared
+      statement of this package (Theorem 1, Theorem 2 across all 22 odd primes
+      3 <= r <= 83, Theorem 3 across all 16 odd primes 89 <= r <= 167, their
+      unified combination across all 38 odd primes 3 <= r <= 167, and the three
+      predicate examples of Section 2), and the Lean work formalizes all of
+      them in pure-kernel Lean 4; the formalization presents no result that the
+      paper does not. The prime cases r = 3, 5, 7, 11, 13, 17, 23, 29, 37 are
+      printed prior work, listed above; the proofs of them here are second
+      proofs. Dated prior-work searches (OpenAlex, Semantic Scholar, arXiv,
+      zbMATH Open, Crossref, HAL, OEIS, GitHub, Zenodo, Stack Exchange, and
+      Google Scholar through 2026-11-24) did not find prior proofs of the 29
+      prime cases r in {19, 31, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83,
+      89, 97, 101, 103, 107, 109, 113, 127, 131, 137, 139, 149, 151, 157, 163,
+      167}. Generated and checked by AI systems. No human mathematician has yet
+      refereed the proof.
+      Companion page: https://mathdiscoveries.org/results/odd-perfect-equal-exponents.
   - title: "Extensions of some results concerning odd perfect numbers"
     authors:
       - "Graeme L. Cohen"
@@ -40,7 +67,7 @@ sources:
     note: >-
       Excludes beta = 6, 8, 11, 14, 18 (including prime cases r = 13, 17, 23,
       29, 37 independently proved here), states Kanold's (1941) fact p != r
-      (proved unconditionally for all odd primes r >= 3 in notSpecial_of_prime),
+      (proved for all odd primes r >= 3 in notSpecial_of_prime),
       and describes unsuccessful attempts at beta = 9, 15, 20, 21, 23
       (r = 19, 31, 41, 43, 47, treated in Theorem 2 of the companion paper).
       The companion paper reports reading it in full (pp. 70-76).
@@ -55,9 +82,8 @@ sources:
     note: >-
       Excludes beta = 5, 12, 17, 24, 62 (including prime case r = 11
       independently proved here), following Steuerwald (1937, beta = 1),
-      Kanold (1941, beta = 2), McDaniel (1970, beta = 1 mod 3), and Hagis and
-      McDaniel (1972, beta = 3). The companion paper reports reading it in
-      full (pp. 25-28); McDaniel (1970) is unread [to check].
+      Kanold (1941, beta = 2), and Hagis and McDaniel (1972, beta = 3).
+      The companion paper reports reading it in full (pp. 25-28).
   - title: "More on the Nonexistence of Odd Perfect Numbers of a Certain Form"
     authors:
       - "Patrick A. Brown"
@@ -127,50 +153,62 @@ sources:
       Excludes the case in which every non-special exponent is 6 (r = 7),
       which is proved here independently. The companion paper reports reading
       it in full (pp. 13-15).
-  - title: "Odd Perfect Numbers with Equal Non-Special Exponents r - 1: Exclusion Through 167, with Kernel Proofs Through 83"
+  - title: "Odd multiperfect numbers"
     authors:
-      - "Tyler B. Hughes"
-    id: "https://doi.org/10.5281/zenodo.24673269"
+      - "Shi-Chao Chen"
+      - "Hao Luo"
+    id: "https://arxiv.org/abs/1102.4396"
     type: paper
-    location: "https://doi.org/10.5281/zenodo.24673269"
-    relationship: formalizes
-    author_endorsement: participated
-    note: >-
-      The companion paper. It states and proves in writing every compared
-      statement of this package (Theorem 1, Theorem 2 in full for all 22 odd
-      primes 3 <= r <= 83, whose certificates and soundness argument the paper
-      explains and the Lean kernel checks, and the three predicate examples of
-      Section 2), and the Lean work formalizes them; the formalization presents
-      no result that the paper does not. The prime cases r = 3, 5, 7, 11, 13,
-      17, 23, 29, 37 are printed prior work, listed above; the proofs of them
-      here are second proofs. Theorem 3 (the 16 primes 89 <= r <= 167) is
-      checked by external factor-tree certificates with written soundness and
-      is not in this package. Dated prior-work searches (OpenAlex, Semantic
-      Scholar, arXiv, zbMATH Open, Crossref, HAL, OEIS, GitHub, Zenodo, Stack
-      Exchange, and Google Scholar through 2026-11-24) did not find prior
-      proofs of the 13 prime cases r = 19, 31, 41, 43, 47, 53, 59, 61, 67, 71,
-      73, 79, 83. AI systems built and directed by Tyler B. Hughes
-      generated and checked this work. No human mathematician has yet refereed
-      the proof.
-      Companion page: https://mathdiscoveries.org/results/odd-perfect-equal-exponents.
+    location: "Bull. Aust. Math. Soc. (2013); preprint arXiv:1102.4396v1 (2011)"
+    relationship: background
+    note: "Full text of arXiv:1102.4396v1 read (pp. 1-10; journal version not read). Corollary 3.2 Remark (p. 7) excludes the partial equal-exponent subcase with 5 among the non-special primes (5 not dividing 2*beta + 1), special prime congruent to 1 (mod 20), and special exponent congruent to 13 (mod 20)."
+  - title: "Every quasiperfect number has at least eight distinct prime factors"
+    authors:
+      - "Akira Toyohara"
+      - "Ye Tao"
+      - "Siqiong Yao"
+    id: "https://arxiv.org/abs/2608.02066"
+    type: paper
+    location: "Preprint, arXiv:2608.02066 (August 2026)"
+    relationship: background
+    note: "Abstract and Sections 1-2 of arXiv:2608.02066v1 read; remaining computational sections not read. Background methodological precedent on finite case-elimination computations with Lean formalization for quasiperfect numbers (distinct from odd perfect numbers)."
+  - title: "On odd perfect numbers with exactly one even exponent greater than 2"
+    authors:
+      - "Pascal Ochem"
+      - "Joshua Zelinsky"
+    id: "https://arxiv.org/abs/2607.19746"
+    type: paper
+    location: "Preprint, arXiv:2607.19746v1 (July 2026)"
+    relationship: background
+    note: "Full text read (arXiv v1, pp. 1-15). Theorem 1 (p. 1) proves that if all even exponents of an odd perfect number N equal 2 except one notable exponent q >= 4, then the notable prime is 3 and q >= 23,000,000,000. Distinct exponent regime from the uniform equal-exponent hypothesis H(r) proved here."
 
 related_formalizations: []
 
 status:
   scope: >-
-    Unconditionally proved in Lean 4 + Mathlib with standard axioms only (zero
-    sorry, zero native_decide): notSpecial_of_prime for every odd prime r >= 3
+    Proved in pure-kernel Lean 4 + Mathlib with standard axioms
+    only (zero sorry in Solution.lean and the audited Opn library, zero
+    native_decide, 3,822 explicitly listed public theorems and lemmas verified
+    in Opn/Verify.lean; Challenge.lean holds the intentional Palomar Comparator
+    sorry placeholders): notSpecial_of_prime for every odd prime r >= 3
     (Theorem 1: in an odd perfect number whose prime exponents are each odd or
-    r - 1, r does not have an odd exponent),
-    no_odd_perfect_equal_exponents_all_primes_le_73 covering all
-    20 odd primes 3 <= r <= 73 (retained from v1/v2),
+    r - 1, r does not have an odd exponent; proved unconditionally, while the
+    satisfiability of its odd-perfect-number hypotheses remains conditional on a
+    counterexample to OpnChallenge.NoOddPerfectOddOrEqualPrimePred: Opn.Sanity.cond_notSpecial_of_prime proves its
+    hypotheses satisfiable exactly when that open statement fails),
+    no_odd_perfect_equal_exponents_all_primes_le_73 covering all 20 odd primes
+    3 <= r <= 73 (retained for continuity),
     no_odd_perfect_equal_exponents_all_primes_le_83 covering all 22 odd primes
-    3 <= r <= 83 (Theorem 2 in full, every beta <= 41 with 2*beta + 1 prime,
-    adding complete kernel-checked certificates for r = 79 and r = 83), and
-    non-vacuity checks (perfect_six, equalExponents_3_2205,
-    equalExponents_19_1937102445). Theorem 3 (the 16 upper-range primes
-    89 <= r <= 167) is verified by 16.3 MB of external factor-tree certificates
-    with written soundness and is not packaged in this repository.
+    3 <= r <= 83 (Theorem 2 in full),
+    no_odd_perfect_equal_exponents_89_to_167 covering all 16 odd primes
+    89 <= r <= 167 (Theorem 3 in full),
+    no_odd_perfect_equal_exponents_all_primes_le_167 covering all 38 odd primes
+    3 <= r <= 167 (1 <= beta <= 83; separately compared unified corollary
+    combining Theorems 2 and 3, accounting for why Opn/fidelity.json tags 4
+    compared claims as is_main alongside the 3 numbered paper theorems), and
+    hypothesis-satisfiability checks
+    (perfect_six, equalExponents_3_2205, equalExponents_19_1937102445). Odd
+    primes r >= 173 remain open.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -179,22 +217,23 @@ automation:
   methods:
     - method: agent
       models: []
-      framework: "AI research agent pipeline built and directed by Tyler B. Hughes"
-      tool_setup: >-
-        Autonomous builder, adversarial falsifier, and reviewer agents searched
-        cyclotomic contradiction certificates, formalized the soundness engine,
-        Kanold's theorem, and every prime case 3 <= r <= 83 in Lean 4 + Mathlib,
-        and verified every compared theorem in the kernel.
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine"
-      prompting_notes: "Goal-directed mathematical discovery and Lean 4 formalization."
+      prompting_notes: >-
+        The human author selected the problem scope, built and operated the
+        automated workflow, and curated the published repository without
+        manually authoring or refereeing the proofs; automated AI systems
+        carried out cyclotomic contradiction search, soundness formalization,
+        pure-kernel Lean 4 proof construction across all 38 odd primes
+        3 <= r <= 167, and statement-fidelity checks, while local mechanical
+        proof checking was performed by the Lean 4 kernel and independent
+        Palomar Comparator verification runs after submission.
   spend_usd: "not tracked"
-  notes: >-
-    All certificates, Lean 4 proofs, and internal adversarial reviews were
-    produced by AI systems built and directed by Tyler B. Hughes. No
-    human mathematician has yet refereed the proof.
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: ""
@@ -202,11 +241,27 @@ fidelity:
 review:
   status: agent-reviewed
   reviewers:
-    - "Internal adversarial falsifier and reviewer agents"
+    - "AI systems (automated statement-fidelity assessment)"
   notes: >-
-    Checked by separate internal falsifier and reviewer agents and audited for
-    standard axioms only via Opn/Verify.lean. Not yet refereed by a human
-    mathematician.
+    Checked via Opn/Verify.lean (3,822 explicitly listed public theorems and
+    lemmas; Solution.lean and the audited library use zero sorry, zero
+    native_decide, and standard axioms propext, Quot.sound, Classical.choice
+    only, while Challenge.lean holds the intentional Palomar Comparator sorry
+    placeholders). Independent mechanical Lean checking and automated editorial
+    review are performed through the Palomar submission pipeline. An automated
+    statement-fidelity assessment recorded in Opn/fidelity.json documents all 8
+    compared Lean theorem statements mapped against their informal mathematical
+    statements, together with hypothesis-satisfiability witnesses and
+    open-problem receipt in Opn/Sanity.lean and domain/quantifier signoffs
+    across all 8 claims (sanitized reader copies omit model/harness/session
+    provenance; in Opn/fidelity.json and Opn/receipt.json, sources_sha256
+    41b7c2bbab2cbcd940e919b3c6a7247bb39155b89819ae71f0fb34ce82de83da is the
+    aggregate SHA-256 over the 239 tracked Lean source files in
+    per_file_sha256, whereas the shipped informal statement transcription
+    sources/statements.md has verified SHA-256
+    0266d99b22ff3ad24250ddc3f38a8a47562e80bba39985bdd44d75786a05191a (note
+    that Opn/receipt.json records only the pre-export source_doc path without
+    a separate file digest)). No human mathematician has yet refereed the proof.
 
 alignment:
   namespace: "OpnChallenge"
@@ -215,31 +270,41 @@ alignment:
       lean: "OpnChallenge.notSpecial_of_prime"
       module: "Challenge"
       status: proved
-      note: "Proved unconditionally for every odd prime r >= 3."
+      note: "Proved unconditionally for every odd prime r >= 3; only the satisfiability of its odd-perfect-number hypotheses remains conditional on a counterexample to OpnChallenge.NoOddPerfectOddOrEqualPrimePred, which remains open (Opn.Sanity.cond_notSpecial_of_prime)."
     - source: "No equal-exponent odd perfect number for any odd prime 3 <= r <= 73"
       lean: "OpnChallenge.no_odd_perfect_equal_exponents_all_primes_le_73"
       module: "Challenge"
       status: proved
-      note: "Covers all 20 odd primes through r = 73 (retained from v1/v2 for continuity)."
+      note: "Covers all 20 odd primes through r = 73 (retained for continuity)."
     - source: "Theorem 2 of the companion paper in full: no equal-exponent odd perfect number for any odd prime 3 <= r <= 83"
       lean: "OpnChallenge.no_odd_perfect_equal_exponents_all_primes_le_83"
       module: "Challenge"
       status: proved
-      note: "Covers all 22 odd primes through r = 83 (adding complete kernel certificates for r = 79 and r = 83)."
-    - source: "Non-vacuity: 6 is perfect"
+      note: "Covers all 22 odd primes through r = 83."
+    - source: "Theorem 3 of the companion paper in full: no equal-exponent odd perfect number for any odd prime 89 <= r <= 167"
+      lean: "OpnChallenge.no_odd_perfect_equal_exponents_89_to_167"
+      module: "Challenge"
+      status: proved
+      note: "Covers all 16 odd primes in [89, 167] via deduplicated pure-kernel FastCert verification."
+    - source: "Separately compared unified corollary (Theorems 2 and 3 combined, tagged is_main in Opn/fidelity.json): no equal-exponent odd perfect number for any odd prime 3 <= r <= 167"
+      lean: "OpnChallenge.no_odd_perfect_equal_exponents_all_primes_le_167"
+      module: "Challenge"
+      status: proved
+      note: "Covers all 38 odd primes through r = 167 (1 <= beta <= 83)."
+    - source: "Predicate satisfiability witness: 6 is perfect"
       lean: "OpnChallenge.perfect_six"
       module: "Challenge"
       status: proved
-      note: "Confirms Nat.Perfect is non-vacuous."
-    - source: "Non-vacuity: EqualExponents 3 2205"
+      note: "Confirms Nat.Perfect is inhabited."
+    - source: "Predicate satisfiability witness (existential): EqualExponents 3 2205"
       lean: "OpnChallenge.equalExponents_3_2205"
       module: "Challenge"
       status: proved
-      note: "Confirms EqualExponents 3 is non-vacuous."
-    - source: "Non-vacuity: EqualExponents 19 1937102445"
+      note: "Confirms EqualExponents 3 is inhabited (existential statement in Challenge.lean without naming the special prime; the implementation proof in Opn/Certs3To73.lean uses witness pi = 5)."
+    - source: "Predicate satisfiability witness (existential): EqualExponents 19 1937102445"
       lean: "OpnChallenge.equalExponents_19_1937102445"
       module: "Challenge"
       status: proved
-      note: "Confirms EqualExponents 19 is non-vacuous."
+      note: "Confirms EqualExponents 19 is inhabited (existential statement in Challenge.lean without naming the special prime; the implementation proof in Opn/Certs3To73.lean uses witness pi = 5)."
 
 acknowledgements: "Built on Lean 4 and Mathlib."

@@ -66,7 +66,7 @@ theorem witnessOk_two {c : T2.Counted} (hm : 2 ≤ c.m)
     ∃ p q : ℕ, p.Prime ∧ q.Prime ∧ p ≠ q ∧ p ∣ c.m ∧ q ∣ c.m := by
   unfold T2.witnessOk at h
   have hc : (c.count == 2) = true := by simp [h2]
-  rw [if_pos hc] at h
+  simp only [hc, ↓reduceIte] at h
   simp only [Bool.and_eq_true, decide_eq_true_eq, bne_iff_ne, ne_eq,
     Bool.not_eq_true'] at h
   obtain ⟨⟨⟨ha, ham⟩, hw⟩, hpp⟩ := h

@@ -1,0 +1,93 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "OpnChallenge.EqualExponents",
+      "type": "ℕ → ℕ → Prop",
+      "value": "fun (r N : ℕ) => ∃ (π : ℕ), Nat.Prime π ∧ ∀ (q : ℕ), Nat.Prime q → q ∣ N → q ≠ π → N.factorization q = r - 1",
+      "value_typed": "fun (r N : ℕ) => ∃ (π : ℕ), Nat.Prime π ∧ ∀ (q : ℕ), Nat.Prime q → q ∣ N → q ≠ π → (N.factorization : ℕ → ℕ) q = r - 1"
+    },
+    {
+      "kind": "def",
+      "name": "OpnChallenge.NoOddPerfectOddOrEqualPrimePred",
+      "type": "Prop",
+      "value": "¬∃ (r : ℕ),\n    Nat.Prime r ∧\n      3 ≤ r ∧\n        ∃ (N : ℕ),\n          Odd N ∧ N.Perfect ∧ ∀ (q : ℕ), Nat.Prime q → q ∣ N → Odd (N.factorization q) ∨ N.factorization q = r - 1",
+      "value_typed": "¬∃ (r : ℕ),\n    Nat.Prime r ∧\n      3 ≤ r ∧\n        ∃ (N : ℕ),\n          Odd N ∧\n            N.Perfect ∧\n              ∀ (q : ℕ), Nat.Prime q → q ∣ N → Odd ((N.factorization : ℕ → ℕ) q) ∨ (N.factorization : ℕ → ℕ) q = r - 1"
+    },
+    {
+      "kind": "def",
+      "name": "OpnChallenge.NotSpecial",
+      "type": "ℕ → Prop",
+      "value": "fun (r : ℕ) =>\n  ∀ (N : ℕ),\n    Odd N →\n      N.Perfect →\n        (∀ (q : ℕ), Nat.Prime q → q ∣ N → Odd (N.factorization q) ∨ N.factorization q = r - 1) →\n          ¬Odd (N.factorization r)",
+      "value_typed": "fun (r : ℕ) =>\n  ∀ (N : ℕ),\n    Odd N →\n      N.Perfect →\n        (∀ (q : ℕ), Nat.Prime q → q ∣ N → Odd ((N.factorization : ℕ → ℕ) q) ∨ (N.factorization : ℕ → ℕ) q = r - 1) →\n          ¬Odd ((N.factorization : ℕ → ℕ) r)"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "OpnChallenge.EqualExponents",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "OpnChallenge.NoOddPerfectOddOrEqualPrimePred",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "OpnChallenge.NotSpecial",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "OpnChallenge.equalExponents_19_1937102445",
+      "statement": "OpnChallenge.EqualExponents 19 1937102445",
+      "statement_sha256": "837a516a9a09e14c855b88ad43bcb1b7e0f689c93bfd84e0691a8d144d8b83d4"
+    },
+    {
+      "name": "OpnChallenge.equalExponents_3_2205",
+      "statement": "OpnChallenge.EqualExponents 3 2205",
+      "statement_sha256": "02083251e7cdf918ebce461b683c4f252cd5c5f6d6607f9e2b7dcdbcb76c5ec6"
+    },
+    {
+      "name": "OpnChallenge.no_odd_perfect_equal_exponents_89_to_167",
+      "statement": "∀ (r : ℕ), Nat.Prime r → 89 ≤ r → r ≤ 167 → ¬∃ (N : ℕ), Odd N ∧ N.Perfect ∧ OpnChallenge.EqualExponents r N",
+      "statement_sha256": "dfd2d4f8cae3817283fb5928a2b330046e9ad2029b8f06e19952b8e6500d3404"
+    },
+    {
+      "name": "OpnChallenge.no_odd_perfect_equal_exponents_all_primes_le_167",
+      "statement": "∀ (r : ℕ), Nat.Prime r → 3 ≤ r → r ≤ 167 → ¬∃ (N : ℕ), Odd N ∧ N.Perfect ∧ OpnChallenge.EqualExponents r N",
+      "statement_sha256": "a8d261ff9b85456c4010b321cf91e44ec229fae182b852aedad99c5c8c020a78"
+    },
+    {
+      "name": "OpnChallenge.no_odd_perfect_equal_exponents_all_primes_le_73",
+      "statement": "∀ (r : ℕ), Nat.Prime r → 3 ≤ r → r ≤ 73 → ¬∃ (N : ℕ), Odd N ∧ N.Perfect ∧ OpnChallenge.EqualExponents r N",
+      "statement_sha256": "d3ce6d075b4ccdd007e6987fac5254c99be5f7fcebe7a4df65803ea0f3d13199"
+    },
+    {
+      "name": "OpnChallenge.no_odd_perfect_equal_exponents_all_primes_le_83",
+      "statement": "∀ (r : ℕ), Nat.Prime r → 3 ≤ r → r ≤ 83 → ¬∃ (N : ℕ), Odd N ∧ N.Perfect ∧ OpnChallenge.EqualExponents r N",
+      "statement_sha256": "8befdbb8a375a2332feedaa67e7df2f916d4ed1dc6da0488bccb77fdff85cc03"
+    },
+    {
+      "name": "OpnChallenge.notSpecial_of_prime",
+      "statement": "∀ {r : ℕ}, Nat.Prime r → 3 ≤ r → OpnChallenge.NotSpecial r",
+      "statement_sha256": "e2e5e84f8e8baa26e3c740b5723c70d7819311c57dfaca437679b94f110a49e8"
+    },
+    {
+      "name": "OpnChallenge.perfect_six",
+      "statement": "Nat.Perfect 6",
+      "statement_sha256": "0ca0b87c7ba98bff7eb345b1f37dc1303aa05b7c1892358ba77201c72f7553cd"
+    }
+  ]
+}

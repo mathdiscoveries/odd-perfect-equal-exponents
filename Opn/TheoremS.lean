@@ -194,7 +194,7 @@ theorem counted_set {c : T2.Counted} (hm : 2 ≤ c.m)
         exact ⟨hq, hqd⟩
   · unfold T2.witnessOk at hw
     have hc : (c.count == 2) = false := by simp [h2]
-    rw [if_neg (by simp [hc])] at hw
+    simp only [hc, Bool.false_eq_true, ↓reduceIte] at hw
     have h1 : c.count = 1 := by simpa using hw
     refine ⟨{c.m.minFac}, by rw [card_singleton, h1], ?_⟩
     intro s hs

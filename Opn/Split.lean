@@ -114,7 +114,7 @@ theorem provenPrimes_eq (ps : List PCert) (acc : List Nat)
     have h0 := h 0 (by simp)
     simp only [List.take_zero, List.map_nil, List.reverse_nil,
       List.nil_append, List.getElem_cons_zero] at h0
-    simp only [provenPrimes, h0, if_true]
+    simp only [provenPrimes, h0, ↓reduceIte]
     rw [ih (p.n :: acc)]
     · simp
     · intro i hi
@@ -134,7 +134,7 @@ theorem stepsAux_eq (r : Nat) (sp : Option Nat) (proven : List Nat)
     have h0 := h 0 (by simp)
     simp only [List.take_zero, List.map_nil, List.append_nil,
       List.getElem_cons_zero, stepCond] at h0
-    simp only [stepsAux, h0, if_true]
+    simp only [stepsAux, h0, ↓reduceIte]
     rw [ih (acc ++ [s.parent])]
     · simp
     · intro i hi
@@ -155,7 +155,7 @@ theorem countedAux_eq (r : Nat) (parents : List Nat) (cs : List Counted)
     have h0 := h 0 (by simp)
     simp only [List.take_zero, List.map_nil, List.reverse_nil,
       List.nil_append, List.getElem_cons_zero, countedCond] at h0
-    simp only [countedAux, h0, if_true]
+    simp only [countedAux, h0, ↓reduceIte]
     rw [ih (x.m :: seen) (total + x.count)]
     · simp [Nat.add_assoc]
     · intro i hi
@@ -188,7 +188,7 @@ theorem caseOk_eq (c : Cert) (j : Nat) (hj : j < c.cases.length)
   simp only [List.nil_append]
   rw [hK]
   simp only [List.append_nil, Nat.zero_add]
-  rw [if_pos hN]
+  simp only [hN, ↓reduceIte]
 
 theorem checkCert_of_parts (c : Cert) (hh : headOk c = true)
     (hp : ∀ i, i < c.primes.length → pAt c i = true)

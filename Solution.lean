@@ -26,6 +26,13 @@ def NotSpecial (r : ℕ) : Prop :=
       Odd (N.factorization q) ∨ N.factorization q = r - 1) →
     ¬ Odd (N.factorization r)
 
+/-- Open problem (Euler / Steuerwald / Kanold): no odd perfect number exists
+whose prime exponents are each odd or equal to `r - 1` for some odd prime `r ≥ 3`.
+Nothing in this package asserts or refutes this proposition. -/
+def NoOddPerfectOddOrEqualPrimePred : Prop :=
+  ¬ ∃ (r : ℕ), r.Prime ∧ 3 ≤ r ∧ ∃ N : ℕ, Odd N ∧ N.Perfect ∧
+      ∀ q : ℕ, q.Prime → q ∣ N → Odd (N.factorization q) ∨ N.factorization q = r - 1
+
 /-- For every odd prime `r ≥ 3`, `r` is not the special prime of an odd
 perfect number whose prime exponents are each odd or `r - 1`. -/
 theorem notSpecial_of_prime {r : ℕ} (hr : r.Prime) (hr3 : 3 ≤ r) :
@@ -45,6 +52,20 @@ theorem no_odd_perfect_equal_exponents_all_primes_le_83
     (r : ℕ) (hr : r.Prime) (h3 : 3 ≤ r) (h83 : r ≤ 83) :
     ¬ ∃ N : ℕ, Odd N ∧ N.Perfect ∧ EqualExponents r N :=
   Opn.no_odd_perfect_equal_exponents_all_primes_le_83 r hr h3 h83
+
+/-- No odd perfect number has equal non-special exponents `r - 1` for any odd
+prime `89 ≤ r ≤ 167` (all 16 odd primes in `[89, 167]`, i.e., `44 ≤ β ≤ 83`). -/
+theorem no_odd_perfect_equal_exponents_89_to_167
+    (r : ℕ) (hr : r.Prime) (h89 : 89 ≤ r) (h167 : r ≤ 167) :
+    ¬ ∃ N : ℕ, Odd N ∧ N.Perfect ∧ EqualExponents r N :=
+  Opn.no_odd_perfect_equal_exponents_89_to_167 r hr h89 h167
+
+/-- No odd perfect number has equal non-special exponents `r - 1` for any odd
+prime `3 ≤ r ≤ 167` (all 38 odd primes through `r = 167`, i.e., `β ≤ 83`). -/
+theorem no_odd_perfect_equal_exponents_all_primes_le_167
+    (r : ℕ) (hr : r.Prime) (h3 : 3 ≤ r) (h167 : r ≤ 167) :
+    ¬ ∃ N : ℕ, Odd N ∧ N.Perfect ∧ EqualExponents r N :=
+  Opn.no_odd_perfect_equal_exponents_all_primes_le_167 r hr h3 h167
 
 theorem perfect_six : Nat.Perfect 6 := OpnCerts.perfect_six
 

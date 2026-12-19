@@ -1,0 +1,133 @@
+{
+  "schema_version": 2,
+  "target": "Opn",
+  "sources_sha256": "41b7c2bbab2cbcd940e919b3c6a7247bb39155b89819ae71f0fb34ce82de83da",
+  "scope": "Statement fidelity of the 8 compared theorems of OpnChallenge listed in comparator.json, and of the registered open-problem definition OpnChallenge.NoOddPerfectOddOrEqualPrimePred, against statements.md, the fidelity packet. Proofs, compilation and prior work are outside this scope.",
+  "external_hypotheses": [],
+  "open_problems": [
+    {
+      "lean_def": "OpnChallenge.NoOddPerfectOddOrEqualPrimePred",
+      "source_quote": "Does there exist an odd perfect number `N` whose prime exponents are each odd or equal to `r - 1` for some odd prime `r ≥ 3`? (Equivalently, `NoOddPerfectOddOrEqualPrimePred` asserts that no such odd perfect number exists; whether any odd perfect number exists — or any equal-exponent odd perfect number for odd primes `r ≥ 173` — remains open.)",
+      "lean_statement_sha256": "c7290383ca447e4eedeb6ed3885e626f45e20c163df19feb0b5b9fe8bf562326",
+      "open_citation": "Steuerwald (1937), Kanold (1941), Hagis and McDaniel (1972), McDaniel and Hagis (1975), Cohen and Williams (1985); existence of odd perfect numbers (and equal-exponent odd perfect numbers for odd primes r >= 173) remains open."
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "C1",
+      "label": "Theorem 1",
+      "lean_theorem": "OpnChallenge.notSpecial_of_prime",
+      "lean_statement_sha256": "e2e5e84f8e8baa26e3c740b5723c70d7819311c57dfaca437679b94f110a49e8",
+      "informal_statement": "For every prime `r ≥ 3`, `NotSpecial r` holds: in any odd perfect number `N` whose prime exponents are each odd or equal to `r - 1`, `v_r(N)` is not odd.",
+      "is_main": true,
+      "fidelity": "exact",
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "conditional_witness": "Opn.Sanity.cond_notSpecial_of_prime",
+      "open_problem": "OpnChallenge.NoOddPerfectOddOrEqualPrimePred"
+    },
+    {
+      "claim_id": "C2",
+      "label": "Sub-range of Theorem 2",
+      "lean_theorem": "OpnChallenge.no_odd_perfect_equal_exponents_all_primes_le_73",
+      "lean_statement_sha256": "d3ce6d075b4ccdd007e6987fac5254c99be5f7fcebe7a4df65803ea0f3d13199",
+      "informal_statement": "For every prime `r` with `3 ≤ r ≤ 73` (all 20 odd primes through `73`, i.e., `β = (r - 1)/2 ≤ 36`), there is no odd perfect number `N` with equal non-special exponents `r - 1`.",
+      "is_main": false,
+      "fidelity": "exact",
+      "nonvacuous_witness": "Opn.Sanity.no_odd_perfect_equal_exponents_all_primes_le_73_nonvacuous"
+    },
+    {
+      "claim_id": "C3",
+      "label": "Theorem 2",
+      "lean_theorem": "OpnChallenge.no_odd_perfect_equal_exponents_all_primes_le_83",
+      "lean_statement_sha256": "8befdbb8a375a2332feedaa67e7df2f916d4ed1dc6da0488bccb77fdff85cc03",
+      "informal_statement": "For every prime `r` with `3 ≤ r ≤ 83` (all 22 odd primes through `83`, i.e., `β ≤ 41`), there is no odd perfect number `N` with equal non-special exponents `r - 1`.",
+      "is_main": true,
+      "fidelity": "exact",
+      "nonvacuous_witness": "Opn.Sanity.no_odd_perfect_equal_exponents_all_primes_le_83_nonvacuous"
+    },
+    {
+      "claim_id": "C4",
+      "label": "Theorem 3",
+      "lean_theorem": "OpnChallenge.no_odd_perfect_equal_exponents_89_to_167",
+      "lean_statement_sha256": "dfd2d4f8cae3817283fb5928a2b330046e9ad2029b8f06e19952b8e6500d3404",
+      "informal_statement": "For every prime `r` with `89 ≤ r ≤ 167` (all 16 odd primes in `[89, 167]`, i.e., `44 ≤ β ≤ 83`), there is no odd perfect number `N` with equal non-special exponents `r - 1`.",
+      "is_main": true,
+      "fidelity": "exact",
+      "nonvacuous_witness": "Opn.Sanity.no_odd_perfect_equal_exponents_89_to_167_nonvacuous"
+    },
+    {
+      "claim_id": "C5",
+      "label": "Unified Main Theorem",
+      "lean_theorem": "OpnChallenge.no_odd_perfect_equal_exponents_all_primes_le_167",
+      "lean_statement_sha256": "a8d261ff9b85456c4010b321cf91e44ec229fae182b852aedad99c5c8c020a78",
+      "informal_statement": "For every prime `r` with `3 ≤ r ≤ 167` (all 38 odd primes through `167`, i.e., `1 ≤ β ≤ 83`), there is no odd perfect number `N` with equal non-special exponents `r - 1`.",
+      "is_main": true,
+      "fidelity": "exact",
+      "nonvacuous_witness": "Opn.Sanity.no_odd_perfect_equal_exponents_all_primes_le_167_nonvacuous"
+    },
+    {
+      "claim_id": "C6",
+      "label": "Section 2 predicate example",
+      "lean_theorem": "OpnChallenge.perfect_six",
+      "lean_statement_sha256": "0ca0b87c7ba98bff7eb345b1f37dc1303aa05b7c1892358ba77201c72f7553cd",
+      "informal_statement": "The natural number `6` is perfect (`Nat.Perfect 6`, since `1 + 2 + 3 = 6`).",
+      "is_main": false,
+      "fidelity": "exact",
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "C7",
+      "label": "Section 2 predicate example",
+      "lean_theorem": "OpnChallenge.equalExponents_3_2205",
+      "lean_statement_sha256": "02083251e7cdf918ebce461b683c4f252cd5c5f6d6607f9e2b7dcdbcb76c5ec6",
+      "informal_statement": "`2205 = 3^2 · 5 · 7^2` satisfies `EqualExponents 3 2205` (existential statement: there exists a special prime `π`, witnessed by `π = 5` in the implementation proof `Opn/Certs3To73.lean`).",
+      "is_main": false,
+      "fidelity": "exact",
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "C8",
+      "label": "Section 2 predicate example",
+      "lean_theorem": "OpnChallenge.equalExponents_19_1937102445",
+      "lean_statement_sha256": "837a516a9a09e14c855b88ad43bcb1b7e0f689c93bfd84e0691a8d144d8b83d4",
+      "informal_statement": "`1937102445 = 3^18 · 5` satisfies `EqualExponents 19 1937102445` (existential statement: there exists a special prime `π`, witnessed by `π = 5` in the implementation proof `Opn/Certs3To73.lean`).",
+      "is_main": false,
+      "fidelity": "exact",
+      "nonvacuous_witness": ""
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OpnChallenge.EqualExponents",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "status": "signed-off",
+      "blocking": false,
+      "justification": "r - 1 truncates only for r <= 1. Every use in the compared statements has r >= 3 (C2-C5: hypotheses 3 <= r or 89 <= r; C7: r = 3; C8: r = 19), so r - 1 is ordinary subtraction there. The definition itself is stated for all naturals r, as in Definition 1 of the informal source, and no compared claim relies on the r <= 1 behaviour. No vacuity or semantic drift."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OpnChallenge.NoOddPerfectOddOrEqualPrimePred",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "status": "signed-off",
+      "blocking": false,
+      "justification": "The existential carries 3 <= r beside the subtraction, so r - 1 >= 2 and the truncation cannot occur inside this proposition. No vacuity or semantic drift."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OpnChallenge.NotSpecial",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "status": "signed-off",
+      "blocking": false,
+      "justification": "NotSpecial r is defined for all naturals r, but its only compared use is notSpecial_of_prime, which requires 3 <= r, so r - 1 is ordinary subtraction (an even number >= 2). Had r <= 1 been allowed, the alternative would read \"exponent 0\" and the hypothesis would collapse to \"all exponents odd\"; that case is excluded by the hypothesis. No vacuity or semantic drift."
+    }
+  ],
+  "shipped_source_files": 239
+}

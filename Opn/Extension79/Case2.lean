@@ -10,7 +10,6 @@ public import Opn.Extension79.Data
 @[expose] public section
 set_option maxRecDepth 65536
 set_option maxHeartbeats 0
-set_option Elab.async false
 
 open T2
 

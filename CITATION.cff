@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 type: software
-message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below. AI research agents built and directed by Tyler B. Hughes generated and checked the work. No human mathematician has yet refereed the proof."
-title: "Odd Perfect Numbers: Equal Non-Special Exponents for Every Odd Prime 3 <= r <= 83"
+message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below. AI systems generated and checked the work. No human mathematician has yet refereed the proof."
+title: "Odd Perfect Numbers: Equal Non-Special Exponents for Every Odd Prime 3 <= r <= 167"
 authors:
   - family-names: "Hughes"
     given-names: "Tyler B."

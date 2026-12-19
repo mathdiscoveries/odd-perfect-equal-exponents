@@ -28,4 +28,8 @@ public import Opn.Prime79
 public import Opn.Prime83
 public import Opn.ForcedDivisor
 public import Opn.Window83
+public import Opn.PowerWitnessTable
+public import Opn.FastCheck
+public import Opn.FastSound
+public import Opn.Window167
 public import Opn.DraftTwo
