@@ -1,0 +1,3827 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "python_box_ast_matches_printed",
+      "ok": true
+    },
+    {
+      "detail": "3 > 2",
+      "name": "python_box_stdout",
+      "ok": true
+    },
+    {
+      "detail": "7",
+      "name": "python_box_short",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_partition",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_files_cover_tail",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kernel_reconstructed_pair",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "printed_all_in_range",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "reconstructed_pair_is_3_mod_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r19",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r19",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r23",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r23",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r29",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r29",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r31",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r31",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r37",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r37",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r41",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r41",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r43",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r43",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r47",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r47",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r53",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r53",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r59",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r59",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r61",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r61",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r67",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r67",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r71",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r71",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r73",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r73",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r79",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r79",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r83",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r83",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r89",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r89",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r97",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r97",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r101",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r101",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r103",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r103",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r107",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r107",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r109",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r109",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r113",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r113",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r127",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r127",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r131",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r131",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r137",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r137",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r139",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r139",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r149",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r149",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r151",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r151",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r157",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r157",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r163",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r163",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod3_r167",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "uniform_class_mod5_r167",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r3_main_chain",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r3_case_factors",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r3_prime_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r3_prime_7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r3_prime_13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r3_prime_19",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r3_prime_31",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r3_prime_61",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r3_prime_97",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r3_prime_127",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r3_prime_331",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r3_prime_3169",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r3_case_main_count",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r3_case_main_residues",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r3_case_13_count",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r3_case_13_residues",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r3_case_13_coprime",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r3_case_61_count",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r3_case_61_residues",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r3_case_61_coprime",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r3_case_97_count",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r3_case_97_residues",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r3_case_97_coprime",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "r3_half13_residue",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lemma7_doubling_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lemma7_doubling_bound_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lemma7_doubling_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lemma7_doubling_bound_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lemma7_doubling_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lemma7_doubling_bound_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lemma7_doubling_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lemma7_doubling_bound_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lemma7_doubling_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lemma7_doubling_bound_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lemma7_doubling_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lemma7_doubling_bound_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lemma7_doubling_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lemma7_doubling_bound_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lemma7_doubling_7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lemma7_doubling_bound_7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lemma7_doubling_8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lemma7_doubling_bound_8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lemma7_doubling_9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lemma7_doubling_bound_9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lemma7_doubling_10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lemma7_doubling_bound_10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lemma7_doubling_11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lemma7_doubling_bound_11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lemma7_pi_min_is_4r_plus_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lemma7_cap_below_two",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kanold_example",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ex_small_predicate",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ex_big_predicate",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ex_not_odd_perfect",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "perfect_six",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "companion_r3_coprime",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "companion_r3_mod_r2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "companion_r3_residue",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "companion_r79_coprime",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "companion_r79_mod_r2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "companion_r79_residue",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "companion_r83_coprime",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "companion_r83_mod_r2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "companion_r83_residue",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "companion_r3_is_13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "third_check_inventory",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "third_check_rejections",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r79_pinned",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r79_in_check_all",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r79_t2_cert.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r79_t2_cert2.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r79_third",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r79_one_main",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r79_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r79_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r79_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r79_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r79_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r79_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r79_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r79_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r79_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r79_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r79_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r79_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r79_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r83_pinned",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r83_in_check_all",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r83_t2_cert.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r83_t2_cert2.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r83_third",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r83_one_main",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r83_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r83_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r83_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r83_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r83_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r83_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r83_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r83_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r83_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r83_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r83_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r83_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r89_pinned",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r89_in_check_all",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r89_t2_cert.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r89_t2_cert2.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r89_third",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r89_one_main",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r89_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r89_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r89_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r89_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r89_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r89_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r89_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r89_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r89_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r89_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r89_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r89_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r89_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r89_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r89_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r89_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r89_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r97_pinned",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r97_in_check_all",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r97_t2_cert.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r97_t2_cert2.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r97_third",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r97_one_main",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r97_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r97_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r97_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r97_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r97_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r97_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r97_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r97_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r97_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r97_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r97_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r97_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r97_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r97_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r97_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r101_pinned",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r101_in_check_all",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r101_t2_cert.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r101_t2_cert2.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r101_third",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r101_one_main",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r101_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r101_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r101_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r101_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r101_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r101_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r101_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r101_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r101_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r101_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r101_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r101_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r101_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r101_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r101_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r103_pinned",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r103_in_check_all",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r103_t2_cert.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r103_t2_cert2.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r103_third",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r103_one_main",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r103_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r103_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r103_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r103_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r103_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r103_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r103_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r103_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r103_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r103_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r103_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r103_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r103_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r103_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r107_pinned",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r107_in_check_all",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r107_t2_cert.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r107_t2_cert2.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r107_third",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r107_one_main",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r107_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r107_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r107_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r107_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r107_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r107_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r107_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r107_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r107_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r107_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r107_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r107_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r107_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r107_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r107_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r107_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r107_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r109_pinned",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r109_in_check_all",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r109_t2_cert.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r109_t2_cert2.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r109_third",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r109_one_main",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r109_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r109_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r109_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r109_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r109_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r109_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r109_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r109_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r109_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r109_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r109_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r109_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r109_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r109_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r109_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r109_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r109_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r109_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r109_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r109_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r109_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r109_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r113_pinned",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r113_in_check_all",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r113_t2_cert.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r113_t2_cert2.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r113_third",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r113_one_main",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r113_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r113_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r113_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r113_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r113_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r113_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r113_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r113_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r113_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r113_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r113_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r113_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r113_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r127_pinned",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r127_in_check_all",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r127_t2_cert.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r127_t2_cert2.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r127_third",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r127_one_main",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r127_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r127_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r127_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r127_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r127_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r127_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r127_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r127_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r127_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r127_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r127_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r127_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r127_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r127_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r127_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r127_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r127_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r127_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r127_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r127_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r127_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r131_pinned",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r131_in_check_all",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r131_t2_cert.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r131_t2_cert2.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r131_third",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r131_one_main",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r131_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r131_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r131_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r131_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r131_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r131_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r131_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r131_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r131_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r131_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r131_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r131_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r131_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r131_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r131_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r131_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r131_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r131_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r131_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r131_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r131_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r131_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r131_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r131_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r131_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r131_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r137_pinned",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r137_in_check_all",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r137_t2_cert.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r137_t2_cert2.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r137_third",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r137_one_main",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r137_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r137_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r137_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r137_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r137_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r137_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r137_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r137_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r137_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r137_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r137_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r137_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r137_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r137_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r137_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r137_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r137_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r137_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r137_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r137_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r137_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r137_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r137_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r137_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r137_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r139_pinned",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r139_in_check_all",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r139_t2_cert.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r139_t2_cert2.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r139_third",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r139_one_main",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r139_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r139_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r139_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r139_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r139_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r139_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r139_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r139_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r139_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r139_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r139_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r139_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r139_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r139_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r139_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r139_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r139_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r139_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r139_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r139_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r139_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r139_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r139_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r139_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r149_pinned",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r149_in_check_all",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r149_t2_cert.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r149_t2_cert2.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r149_third",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r149_one_main",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r149_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r149_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r149_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r149_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r149_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r149_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r149_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r149_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r149_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r149_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r149_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r149_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r149_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r149_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r149_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r149_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r149_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r149_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r149_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r149_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r149_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r149_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r149_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r151_pinned",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r151_in_check_all",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r151_t2_cert.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r151_t2_cert2.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r151_third",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r151_one_main",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r151_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r151_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r151_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r151_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r151_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r151_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r151_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r151_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r151_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r151_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r151_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r151_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r151_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r151_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r151_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r151_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r151_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r151_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r151_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r151_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r151_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r151_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r151_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r157_pinned",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r157_in_check_all",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r157_t2_cert.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r157_t2_cert2.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r157_third",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r157_one_main",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r157_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r157_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r157_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r157_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r157_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r157_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r157_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r157_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r157_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r157_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r157_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r157_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r157_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r157_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r157_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r157_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r157_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r157_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r157_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r157_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r157_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r157_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r157_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r157_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r157_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_pinned",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_in_check_all",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_t2_cert.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_t2_cert2.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_third",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_one_main",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r163_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_pinned",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_in_check_all",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_t2_cert.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_t2_cert2.py_holds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_third",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_one_main",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_r167_weight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "flagged_are_1_mod_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "flagged_external_only",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "check_all_runs",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "check_all_final",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "third_cases_total",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "driver_copy_is_pinned_driver",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "third_copy_is_pinned_replay",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "driver_pin_t2_cert.py",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "transcript_pin_t2_cert.py",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "driver_pin_t2_cert2.py",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "transcript_pin_t2_cert2.py",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "driver_pins_two",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "mpdec_context",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "third_uses_gmpy2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lean_opn_pass",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lean_opn_no_native",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lean_opn_kernel_bound",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lean_opn_toolchain_pinned",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lean_compared_axioms",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lean_compared_main",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "trust_claim_count",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "trust_kernel_claims",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "trust_cert_only",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "trust_main_three",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "trust_wording",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "trust_abstract_is_main",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "references_no_placeholder",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "references_one_paywalled",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "certs_table_rows": "$79$ & $39$ & $13$ & $27$ & $81$ & $80$ & $68$ & $934$ & \\texttt{6578ee03883b} \\\\\n$83$ & $41$ & $12$ & $29$ & $86$ & $84$ & $39$ & $948$ & \\texttt{36498927f72f} \\\\\n$89$ & $44$ & $17$ & $30$ & $92$ & $90$ & $84$ & $1393$ & \\texttt{a1bcf4a570d6} \\\\\n$97$ & $48$ & $15$ & $32$ & $98$ & $98$ & $62$ & $976$ & \\texttt{8331c45f7ef1} \\\\\n$101$ & $50$ & $15$ & $33$ & $102$ & $102$ & $46$ & $1293$ & \\texttt{bb32418e1dc0} \\\\\n$103$ & $51$ & $14$ & $35$ & $105$ & $104$ & $54$ & $1763$ & \\texttt{a345a7a339e7} \\\\\n$107$ & $53$ & $17$ & $36$ & $108$ & $108$ & $57$ & $4280$ & \\texttt{c005940430f8} \\\\\n$109$ & $54$ & $22$ & $38$ & $112$ & $110$ & $185$ & $6503$ & \\texttt{9854722fb0ca} \\\\\n$113$ & $56$ & $13$ & $37$ & $116$ & $114$ & $69$ & $1105$ & \\texttt{df12ad2f410d} \\\\\n$127$ & $63$ & $21$ & $43$ & $130$ & $128$ & $82$ & $1811$ & \\texttt{d7541843d563} \\\\\n$131$ & $65$ & $26$ & $44$ & $133$ & $132$ & $129$ & $7761$ & \\texttt{fc6c886b0717} \\\\\n$137$ & $68$ & $25$ & $47$ & $139$ & $138$ & $88$ & $2120$ & \\texttt{0dfecfdb5a9f} \\\\\n$139$ & $69$ & $24$ & $46$ & $140$ & $140$ & $90$ & $7721$ & \\texttt{2358ed76a1db} \\\\\n$149$ & $74$ & $23$ & $49$ & $150$ & $150$ & $87$ & $8661$ & \\texttt{4b6a8f82cde1} \\\\\n$151$ & $75$ & $23$ & $52$ & $153$ & $152$ & $87$ & $2113$ & \\texttt{52c5cc297d6e} \\\\\n$157$ & $78$ & $25$ & $52$ & $159$ & $158$ & $137$ & $2113$ & \\texttt{5d7aafe1286f} \\\\\n$163$ & $81$ & $32$ & $55$ & $164$ & $164$ & $134$ & $2576$ & \\texttt{c30532bccc67} \\\\\n$167$ & $83$ & $33$ & $56$ & $169$ & $168$ & $157$ & $2456$ & \\texttt{4b732e684316} \\\\"
+  },
+  "values": {
+    "box_lines": {
+      "auxiliary": true,
+      "key": "box_lines",
+      "note": "Lines of the Section 1 Python box",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "comp_q_a": {
+      "auxiliary": false,
+      "key": "comp_q_a",
+      "note": "Least prime factor of Phi_79(79), Proposition 12",
+      "ratio": null,
+      "raw": "317",
+      "tex": "317",
+      "word": "three hundred seventeen"
+    },
+    "comp_q_b": {
+      "auxiliary": false,
+      "key": "comp_q_b",
+      "note": "Least prime factor of Phi_83(83), Proposition 12",
+      "ratio": null,
+      "raw": "2657",
+      "tex": "2657",
+      "word": "two thousand six hundred fifty-seven"
+    },
+    "ex_big": {
+      "auxiliary": false,
+      "key": "ex_big",
+      "note": "3^18 * 5 satisfies EqualExponents 19",
+      "ratio": null,
+      "raw": "1937102445",
+      "tex": "1937102445",
+      "word": null
+    },
+    "ex_small": {
+      "auxiliary": false,
+      "key": "ex_small",
+      "note": "3^2 * 5 * 7^2 satisfies EqualExponents 3",
+      "ratio": null,
+      "raw": "2205",
+      "tex": "2205",
+      "word": "two thousand two hundred five"
+    },
+    "high_mod1_list": {
+      "auxiliary": false,
+      "key": "high_mod1_list",
+      "note": "The primes r = 1 mod 4 with 89 <= r <= 167",
+      "ratio": null,
+      "raw": "89, 97, 101, 109, 113, 137, 149, 157",
+      "tex": "89, 97, 101, 109, 113, 137, 149, 157",
+      "word": null
+    },
+    "kanold_cof": {
+      "auxiliary": false,
+      "key": "kanold_cof",
+      "note": "Phi_5(11) / 5",
+      "ratio": null,
+      "raw": "3221",
+      "tex": "3221",
+      "word": "three thousand two hundred twenty-one"
+    },
+    "kanold_phi": {
+      "auxiliary": false,
+      "key": "kanold_phi",
+      "note": "Phi_5(11)",
+      "ratio": null,
+      "raw": "16105",
+      "tex": "16105",
+      "word": "sixteen thousand one hundred five"
+    },
+    "lean_decls": {
+      "auxiliary": false,
+      "key": "lean_decls",
+      "note": "Public declarations in the Opn axiom inventory",
+      "ratio": null,
+      "raw": "3822",
+      "tex": "3822",
+      "word": "three thousand eight hundred twenty-two"
+    },
+    "lean_files": {
+      "auxiliary": false,
+      "key": "lean_files",
+      "note": "Source files of the Opn target",
+      "ratio": null,
+      "raw": "239",
+      "tex": "239",
+      "word": "two hundred thirty-nine"
+    },
+    "lean_version": {
+      "auxiliary": false,
+      "key": "lean_version",
+      "note": "Lean toolchain pinned by the Opn receipt",
+      "ratio": null,
+      "raw": "v4.35.0",
+      "tex": "v4.35.0",
+      "word": null
+    },
+    "lem_cap_den": {
+      "auxiliary": false,
+      "key": "lem_cap_den",
+      "note": "Denominator of 117/64",
+      "ratio": null,
+      "raw": "64",
+      "tex": "64",
+      "word": "sixty-four"
+    },
+    "lem_cap_num": {
+      "auxiliary": false,
+      "key": "lem_cap_num",
+      "note": "Numerator of 117/64",
+      "ratio": null,
+      "raw": "117",
+      "tex": "117",
+      "word": "one hundred seventeen"
+    },
+    "lem_cap_terms": {
+      "auxiliary": false,
+      "key": "lem_cap_terms",
+      "note": "13/12 * 3/2 * 9/8",
+      "ratio": null,
+      "raw": "117/64",
+      "tex": "\\frac{13}{12}\\cdot\\frac{3}{2}\\cdot\\frac{9}{8}",
+      "word": null
+    },
+    "lem_doubling": {
+      "auxiliary": false,
+      "key": "lem_doubling",
+      "note": "Doubling-product bound 9/8",
+      "ratio": null,
+      "raw": "9/8",
+      "tex": "9/8",
+      "word": null
+    },
+    "lem_pi_min": {
+      "auxiliary": false,
+      "key": "lem_pi_min",
+      "note": "pi >= 4r + 1 >= 13",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "lem_x": {
+      "auxiliary": false,
+      "key": "lem_x",
+      "note": "x = 1/9 in the proof of Lemma 7",
+      "ratio": null,
+      "raw": "1/9",
+      "tex": "1/9",
+      "word": null
+    },
+    "low_mod1_list": {
+      "auxiliary": false,
+      "key": "low_mod1_list",
+      "note": "The primes r = 1 mod 4 up to 73",
+      "ratio": null,
+      "raw": "5, 13, 17, 29, 37, 41, 53, 61, 73",
+      "tex": "5, 13, 17, 29, 37, 41, 53, 61, 73",
+      "word": null
+    },
+    "main_claims": {
+      "auxiliary": false,
+      "key": "main_claims",
+      "note": "Main results",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "main_cond": {
+      "auxiliary": false,
+      "key": "main_cond",
+      "note": "Main results conditional on an open problem",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "main_lean": {
+      "auxiliary": false,
+      "key": "main_lean",
+      "note": "Main results proved in Lean",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "main_witnessed": {
+      "auxiliary": false,
+      "key": "main_witnessed",
+      "note": "Main results with witnessed hypotheses",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "max_digits": {
+      "auxiliary": true,
+      "key": "max_digits",
+      "note": "Digits of the largest counted number (Table 2 column)",
+      "ratio": null,
+      "raw": "8661",
+      "tex": "8661",
+      "word": "eight thousand six hundred sixty-one"
+    },
+    "mpdec_digits": {
+      "auxiliary": false,
+      "key": "mpdec_digits",
+      "note": "libmpdec precision of the second checker",
+      "ratio": null,
+      "raw": "200000",
+      "tex": "200{,}000",
+      "word": "two hundred thousand"
+    },
+    "n_branches": {
+      "auxiliary": false,
+      "key": "n_branches",
+      "note": "Cases in the 18 certificates 79 <= r <= 167",
+      "ratio": null,
+      "raw": "370",
+      "tex": "370",
+      "word": "three hundred seventy"
+    },
+    "n_cert_files": {
+      "auxiliary": false,
+      "key": "n_cert_files",
+      "note": "Certificate files 79 <= r <= 167",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "n_checker_runs": {
+      "auxiliary": false,
+      "key": "n_checker_runs",
+      "note": "Runs of the two checkers on the 18 files",
+      "ratio": null,
+      "raw": "36",
+      "tex": "36",
+      "word": "thirty-six"
+    },
+    "n_checkers": {
+      "auxiliary": false,
+      "key": "n_checkers",
+      "note": "Certificate checkers",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "n_compared": {
+      "auxiliary": false,
+      "key": "n_compared",
+      "note": "Theorems compared in the Palomar package",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "n_coprime_pairs": {
+      "auxiliary": true,
+      "key": "n_coprime_pairs",
+      "note": "Pairwise coprimality obligations",
+      "ratio": null,
+      "raw": "1522393",
+      "tex": "1{,}522{,}393",
+      "word": null
+    },
+    "n_direct_kernel": {
+      "auxiliary": false,
+      "key": "n_direct_kernel",
+      "note": "Certificates r <= 73 checked whole by decide +kernel",
+      "ratio": null,
+      "raw": "19",
+      "tex": "19",
+      "word": "nineteen"
+    },
+    "n_entries": {
+      "auxiliary": false,
+      "key": "n_entries",
+      "note": "Counted entries",
+      "ratio": null,
+      "raw": "33099",
+      "tex": "33{,}099",
+      "word": "thirty-three thousand ninety-nine"
+    },
+    "n_exact_named": {
+      "auxiliary": true,
+      "key": "n_exact_named",
+      "note": "Named cases meeting weight r exactly",
+      "ratio": null,
+      "raw": "106",
+      "tex": "106",
+      "word": "one hundred six"
+    },
+    "n_external": {
+      "auxiliary": false,
+      "key": "n_external",
+      "note": "Primes 89 <= r <= 167 (FastCert kernel checks)",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    },
+    "n_high_mod1": {
+      "auxiliary": false,
+      "key": "n_high_mod1",
+      "note": "Primes r = 1 mod 4 with 89 <= r <= 167",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "n_kernel": {
+      "auxiliary": false,
+      "key": "n_kernel",
+      "note": "Odd primes r <= 83 (kernel)",
+      "ratio": null,
+      "raw": "22",
+      "tex": "22",
+      "word": "twenty-two"
+    },
+    "n_large_primes": {
+      "auxiliary": false,
+      "key": "n_large_primes",
+      "note": "Distinct Pocklington prime records",
+      "ratio": null,
+      "raw": "1655",
+      "tex": "1655",
+      "word": "one thousand six hundred fifty-five"
+    },
+    "n_low_mod1": {
+      "auxiliary": false,
+      "key": "n_low_mod1",
+      "note": "Primes r = 1 mod 4, r <= 73",
+      "ratio": null,
+      "raw": "9",
+      "tex": "9",
+      "word": "nine"
+    },
+    "n_low_mod3": {
+      "auxiliary": false,
+      "key": "n_low_mod3",
+      "note": "Primes r = 3 mod 4, r <= 73",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "n_odd_primes": {
+      "auxiliary": false,
+      "key": "n_odd_primes",
+      "note": "Odd primes r <= 167",
+      "ratio": null,
+      "raw": "38",
+      "tex": "38",
+      "word": "thirty-eight"
+    },
+    "n_parent_steps": {
+      "auxiliary": false,
+      "key": "n_parent_steps",
+      "note": "Ordered parent steps",
+      "ratio": null,
+      "raw": "16036",
+      "tex": "16{,}036",
+      "word": "sixteen thousand thirty-six"
+    },
+    "n_printed": {
+      "auxiliary": false,
+      "key": "n_printed",
+      "note": "Classical printed exclusions",
+      "ratio": null,
+      "raw": "9",
+      "tex": "9",
+      "word": "nine"
+    },
+    "n_remaining": {
+      "auxiliary": false,
+      "key": "n_remaining",
+      "note": "Primes not excluded in print",
+      "ratio": null,
+      "raw": "29",
+      "tex": "29",
+      "word": "twenty-nine"
+    },
+    "n_submitted": {
+      "auxiliary": false,
+      "key": "n_submitted",
+      "note": "Odd primes r <= 73 (whole-certificate checker)",
+      "ratio": null,
+      "raw": "20",
+      "tex": "20",
+      "word": "twenty"
+    },
+    "next_beta": {
+      "auxiliary": false,
+      "key": "next_beta",
+      "note": "Half-exponent at next prime",
+      "ratio": null,
+      "raw": "86",
+      "tex": "86",
+      "word": "eighty-six"
+    },
+    "next_prime": {
+      "auxiliary": false,
+      "key": "next_prime",
+      "note": "Next prime after 167",
+      "ratio": null,
+      "raw": "173",
+      "tex": "173",
+      "word": "one hundred seventy-three"
+    },
+    "next_weight": {
+      "auxiliary": false,
+      "key": "next_weight",
+      "note": "Main-case weight needed at 173",
+      "ratio": null,
+      "raw": "174",
+      "tex": "174",
+      "word": "one hundred seventy-four"
+    },
+    "r3_half61": {
+      "auxiliary": false,
+      "key": "r3_half61",
+      "note": "(61 + 1)/2",
+      "ratio": null,
+      "raw": "31",
+      "tex": "31",
+      "word": "thirty-one"
+    },
+    "r3_q127": {
+      "auxiliary": false,
+      "key": "r3_q127",
+      "note": "Phi_3(19) = 3 * 127",
+      "ratio": null,
+      "raw": "127",
+      "tex": "127",
+      "word": "one hundred twenty-seven"
+    },
+    "r3_q13": {
+      "auxiliary": false,
+      "key": "r3_q13",
+      "note": "Phi_3(3) = 13",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "r3_q19": {
+      "auxiliary": false,
+      "key": "r3_q19",
+      "note": "Phi_3(7) = 3 * 19",
+      "ratio": null,
+      "raw": "19",
+      "tex": "19",
+      "word": "nineteen"
+    },
+    "r3_q3169": {
+      "auxiliary": true,
+      "key": "r3_q3169",
+      "note": "Phi_3(97) = 3 * 3169; printed only in the verbatim box",
+      "ratio": null,
+      "raw": "3169",
+      "tex": "3169",
+      "word": "three thousand one hundred sixty-nine"
+    },
+    "r3_q331": {
+      "auxiliary": false,
+      "key": "r3_q331",
+      "note": "Phi_3(31) = 3 * 331",
+      "ratio": null,
+      "raw": "331",
+      "tex": "331",
+      "word": "three hundred thirty-one"
+    },
+    "r3_q61": {
+      "auxiliary": false,
+      "key": "r3_q61",
+      "note": "Phi_3(13) = 3 * 61",
+      "ratio": null,
+      "raw": "61",
+      "tex": "61",
+      "word": "sixty-one"
+    },
+    "r3_q97": {
+      "auxiliary": false,
+      "key": "r3_q97",
+      "note": "Phi_3(61) = 3 * 13 * 97",
+      "ratio": null,
+      "raw": "97",
+      "tex": "97",
+      "word": "ninety-seven"
+    },
+    "refs_read": {
+      "auxiliary": false,
+      "key": "refs_read",
+      "note": "Cited works read in full",
+      "ratio": "16 of 17",
+      "raw": "16/17",
+      "tex": "16 of 17",
+      "word": null
+    },
+    "rho_iters": {
+      "auxiliary": false,
+      "key": "rho_iters",
+      "note": "Pollard rho iterations per attempt",
+      "ratio": null,
+      "raw": "1024",
+      "tex": "1024",
+      "word": "one thousand twenty-four"
+    },
+    "tb_claims": {
+      "auxiliary": true,
+      "key": "tb_claims",
+      "note": "Claims in the trust boundary",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "tb_kernel_claims": {
+      "auxiliary": true,
+      "key": "tb_kernel_claims",
+      "note": "Kernel-proved claims in the trust boundary",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    }
+  }
+}
