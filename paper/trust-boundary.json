@@ -376,7 +376,7 @@
       "guarded_obligation": "1 <= r",
       "category": "intended_convention",
       "guard_decl": "",
-      "disposition": "Truncated r - 1 in the library copy Opn.EqualExponents of OpnChallenge.EqualExponents; the proofs establish 3 <= r from their hypotheses, concrete inputs or checker acceptance."
+      "disposition": "The definition puts no bound on r, so at r = 0 the exponent r - 1 is the truncated value 0. Opn.no_odd_perfect_equal_exponents_all_primes_le_83 assumes 3 <= r, where r - 1 is exact."
     },
     {
       "decl": "Opn.NotSpecial",
@@ -385,7 +385,7 @@
       "guarded_obligation": "1 <= r",
       "category": "intended_convention",
       "guard_decl": "",
-      "disposition": "Truncated r - 1 in the library copy Opn.NotSpecial of OpnChallenge.NotSpecial; the proofs establish 3 <= r from their hypotheses, concrete inputs or checker acceptance."
+      "disposition": "The definition puts no bound on r, so at r = 0 the exponent r - 1 is the truncated value 0. Opn.notSpecial_of_prime assumes 3 <= r, where r - 1 is exact."
     },
     {
       "decl": "OpnCerts.EqualExponents",
@@ -394,7 +394,7 @@
       "guarded_obligation": "1 <= r",
       "category": "intended_convention",
       "guard_decl": "",
-      "disposition": "Truncated r - 1 in the library copy OpnCerts.EqualExponents of OpnChallenge.EqualExponents; the proofs establish 3 <= r from their hypotheses, concrete inputs or checker acceptance."
+      "disposition": "This copy of the predicate puts no bound on r either: its exponent r - 1 is truncated to 0 at r = 0 and is exact for every r >= 1, as in OpnCerts.no_odd_perfect_equal_exponents_3, where r is the number 3."
     },
     {
       "decl": "OpnCerts.NotSpecial",
@@ -403,7 +403,7 @@
       "guarded_obligation": "1 <= r",
       "category": "intended_convention",
       "guard_decl": "",
-      "disposition": "Truncated r - 1 in the library copy OpnCerts.NotSpecial of OpnChallenge.NotSpecial; the proofs establish 3 <= r from their hypotheses, concrete inputs or checker acceptance."
+      "disposition": "This copy of the predicate puts no bound on r either: the alternative N.factorization q = r - 1 has the truncated value 0 at r = 0 and is exact for every r >= 1. OpnCerts.notSpecial_of_prime assumes 3 <= r."
     },
     {
       "decl": "EqualExponentCompanion.forcedDivisor",
@@ -547,7 +547,7 @@
       "guarded_obligation": "Half-open index set",
       "category": "intended_convention",
       "guard_decl": "",
-      "disposition": "Finset.range r enumerates 0, ..., r - 1 (with 2 <= r), giving q^(r-1) plus positive lower terms."
+      "disposition": "Finset.range r enumerates 0, ..., r - 1 (with 2 <= r). The sum is q^(r-1) plus the lower terms, which are nonnegative and include q^0 = 1, so the lower terms add up to at least 1. This holds for every natural q, also q = 0, where the other lower terms are 0."
     },
     {
       "decl": "Opn.geom_mod_of_one",
@@ -556,7 +556,7 @@
       "guarded_obligation": "Zero-modulus convention",
       "category": "intended_convention",
       "guard_decl": "",
-      "disposition": "Standard Lean Nat.mod congruence; holds for all m : Nat (including m = 0 where a % 0 = a) and is applied at positive moduli."
+      "disposition": "The theorem holds for every m : Nat and assumes only q % m = 1 % m. At m = 0, where a % 0 = a, that hypothesis says q = 1 and the conclusion says that the sum is r."
     },
     {
       "decl": "Opn.geom_mod_self",
@@ -688,10 +688,10 @@
       "decl": "Opn.pItemOk_unpack",
       "trap": "nat_div",
       "operand_key": "/ it.p",
-      "guarded_obligation": "Exact division",
+      "guarded_obligation": "Floor quotient, divisor not zero",
       "category": "intended_convention",
       "guard_decl": "",
-      "disposition": "T2.pItemOk checks it.p > 0 and it.p | (n - 1) via it.p ^ it.e | (n - 1) with 1 <= it.e, so (n - 1) / it.p is exact."
+      "disposition": "Here (n - 1) / it.p is the floor quotient of natural numbers, and the theorem does not say that it is exact: T2.pItemOk does not test whether it.p divides n - 1. The divisor is not zero, since T2.primeOk accepts only it.p >= 2. The test that the product of the it.p ^ it.e divides n - 1 is in T2.pCertOk."
     },
     {
       "decl": "Opn.pItemOk_unpack",
@@ -832,10 +832,10 @@
       "decl": "Opn.r_dvd_geom",
       "trap": "nat_mod",
       "operand_key": "% r",
-      "guarded_obligation": "Positive modulus",
+      "guarded_obligation": "Zero-modulus convention",
       "category": "intended_convention",
       "guard_decl": "",
-      "disposition": "Hypothesis q % r = 1 rules out r = 1 (and at r = 0, q = 1 gives 0 | 0); used only for prime r >= 3."
+      "disposition": "The theorem assumes only q % r = 1. This excludes r = 1. At r = 0, where q % 0 = q, it says q = 1, and the conclusion is 0 | 0 for the empty sum."
     },
     {
       "decl": "Opn.r_dvd_geom",
@@ -988,7 +988,7 @@
       "guarded_obligation": "Zero-modulus convention",
       "category": "intended_convention",
       "guard_decl": "",
-      "disposition": "Holds for all m : Nat under Lean Nat.mod (including m = 0 where a % 0 = a) and is invoked only at positive moduli."
+      "disposition": "The theorem holds for every m : Nat and assumes only acc % m = acc. At m = 0, where a % 0 = a, both the hypothesis and the conclusion are trivially true."
     },
     {
       "decl": "T2.powMod_eq",
@@ -997,7 +997,7 @@
       "guarded_obligation": "Zero-modulus convention",
       "category": "intended_convention",
       "guard_decl": "",
-      "disposition": "Holds for all m : Nat under Lean Nat.mod (including m = 0 where a % 0 = a) and is invoked only at positive moduli."
+      "disposition": "The theorem has no hypothesis on m. At m = 0, where a % 0 = a, it says that powMod b e 0 is b ^ e."
     },
     {
       "decl": "T2.rootAux_spec",
@@ -1283,7 +1283,8 @@
       "lean_decl": "Opn.r_dvd",
       "partial_lean_decl": "",
       "assumptions": "r an odd prime; N odd and perfect, with a prime pi such that every prime q != pi dividing N has v_q(N) = r - 1 (hypothesis H(r)).",
-      "artifact_ids": []
+      "artifact_ids": [],
+      "not_compared": true
     },
     {
       "id": "prop_count",
@@ -1320,7 +1321,8 @@
       "partial_lean_decl": "",
       "assumptions": "r prime with r >= 3; N odd and perfect with equal exponents r - 1 as in Definition 4(1).",
       "artifact_ids": [],
-      "short_title": "Forced geometric divisor"
+      "short_title": "Forced geometric divisor",
+      "not_compared": true
     },
     {
       "id": "prop_factor_residue",
@@ -1333,7 +1335,8 @@
       "partial_lean_decl": "",
       "assumptions": "r an odd prime.",
       "artifact_ids": [],
-      "short_title": "First-power prime factor"
+      "short_title": "First-power prime factor",
+      "not_compared": true
     }
   ]
 }

@@ -1,4 +1,4 @@
-"""Hermetic exact computation for the Draft 4 manuscript.
+"""Hermetic exact computation for the manuscript.
 
 Odd perfect numbers with equal non-special exponents r - 1. Integers and
 fractions only. Reads only the inputs declared in `[compute] inputs`:
@@ -13,7 +13,7 @@ fractions only. Reads only the inputs declared in `[compute] inputs`:
   drivers launch subprocesses);
 - inputs/lean-receipt-opn.json, inputs/lean-toolchain.txt: byte copies of
   the Opn target receipt and the package lean-toolchain;
-- inputs/lean-comparator.json: byte copy of the Palomar comparator.json;
+- inputs/lean/comparator.json: byte copy of the Palomar comparator.json;
 - trust-boundary.json and references-checked.md.
 
 Every printed number is emitted here and referenced in the manuscript
@@ -488,7 +488,7 @@ def check_lean(em):
             note='Source files of the Opn target')
     em.emit('lean_decls', rec['declarations_verified'],
             note='Public declarations in the Opn axiom inventory')
-    comp = read_json(HERE / 'inputs' / 'lean-comparator.json')
+    comp = read_json(HERE / 'inputs' / 'lean' / 'comparator.json')
     names = comp['theorem_names']
     em.check('lean_compared_axioms', sorted(comp['permitted_axioms'])
              == sorted(STANDARD_AXIOMS.split(', ')))
