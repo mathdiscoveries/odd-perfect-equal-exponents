@@ -8,7 +8,7 @@ These are the programs of the paper, with the files they read and write. The Lea
 | `paper/certs/checkers/t2_cert.py` | See the comment at its top; it also names files that are not here | not named in the text | not run for this page; used by `certs/check_all.py` |
 | `paper/certs/checkers/t2_cert2.py` | See the comment at its top; it also names files that are not here | not named in the text | not run for this page; used by `certs/check_all.py` |
 | `paper/certs/third_check.py` | Replay a separately authored certificate checker with exact GMP operations. | not named in the text | not run for this page |
-| `paper/compute.py` | Hermetic exact computation for the manuscript. | Section 4 | 2 s |
+| `paper/compute.py` | Hermetic exact computation for the manuscript. | Section 4 | 3 s |
 | `paper/ouropen_emit.py` | Zero-dependency value emitter for hermetic `compute.py` scripts. | not named in the text | used by `compute.py` |
 
 ## What rests on a program
@@ -27,7 +27,7 @@ A program below also reads records of how the paper was made. We do not publish 
 - `compute.py` reads `inputs/lean-receipt-opn.json`, of which the copy here differs, see Checksums
 - `compute.py` reads `references-checked.md`, not in this folder
 
-These files belong to the edition 2026-12-28-v7 of the paper.
+These files belong to the edition 2026-12-28-v8 of the paper.
 
 ## Checksums
 
@@ -36,4 +36,4 @@ These files belong to the edition 2026-12-28-v7 of the paper.
 - `inputs/lean-receipt-opn.json`: the record as the Lean package here holds it. SHA-256 of the original: `e222485d325f48d5336b93630ff96608d7f77ae6ce29fce9a9287e36722c1648`; of this copy: `d3ba6d526d00d96e2d3f3944b4b1902dc5ca6d44353c8fe0084279fccf7d91fe`.
 - `numbers.json`: the name of the file format is neutral and notes of the build are left out. SHA-256 of the original: `8b7518ae53d139f58af07f2f4bea0a6004f2b6b8c8b77e184e172cbeec61ee8f`; of this copy: `2499f5e93727eb0a3a6807178b67c62eb1566ed710150bd948520732b7f700dd`.
 - `ouropen_emit.py`: internal names in comments and messages are neutral, and the output always goes beside the script. SHA-256 of the original: `f5a947a8a647e84e2a21dee47c8337de977d36fbbb3e87255c241f7c8753f99d`; of this copy: `941c61859267edf4387ad4a1dba83687dce4241a965b7f071ce4a191ed51f254`.
-- `trust-boundary.json`: internal keys are left out and files are named as they lie in this folder; the checksums inside it are those of the originals. SHA-256 of the original: `ff877cf35e09bc522f05be6076a470497d98ad20a84e6707a60b1e63a5aa260f`; of this copy: `d2c7ee1b185f719c01c4031450f01f7c99a9fd44b60f60fe66731d5c2e738d16`.
+- `trust-boundary.json`: internal keys are left out and files are named as they lie in this folder; the checksums inside it are those of the originals. SHA-256 of the original: `3206c4707c8f518e4a4cdfb7ce7cebfedbabc844969b8602f4ac970a8f38d36a`; of this copy: `49bd4f152d00cae7254392bc44832debb8b07aa3fd22457108b740b3d86ab005`.

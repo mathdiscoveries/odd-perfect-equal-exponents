@@ -31,8 +31,8 @@ print HOLDS.
 
 Each checker runs as `python -I -X int_max_str_digits=0` (certificates
 hold integers of more than 4300 digits); the 36 runs go in parallel.
-Run from the repository root:
-    python3 -I papers/odd-perfect-equal-exponents/draft2/certs/check_all.py
+Run from the folder that holds `certs`:
+    python3 -I certs/check_all.py
 """
 # Standard Library
 import hashlib

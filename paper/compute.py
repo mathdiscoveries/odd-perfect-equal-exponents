@@ -11,13 +11,16 @@ fractions only. Reads only the inputs declared in `[compute] inputs`:
   SHA-256 digests are checked against the trust-boundary pins; they are
   staged as text because the sandbox audits every `.py` input and both
   drivers launch subprocesses);
-- inputs/lean-receipt-opn.json, inputs/lean-toolchain.txt: byte copies of
-  the Opn target receipt and the package lean-toolchain;
+- inputs/lean-receipt-opn.json: an earlier receipt of the Opn target, for
+  the sources before a change of comments in Opn/Sanity.lean;
+- inputs/lean-toolchain.txt: byte copy of the package lean-toolchain;
 - inputs/lean/comparator.json: byte copy of the Palomar comparator.json;
 - trust-boundary.json and references-checked.md.
 
-Every printed number is emitted here and referenced in the manuscript
-through `\\val`, `\\valword`, `\\valratio` or `\\valtable`.
+The manuscript prints emitted values through `\\val`, `\\valword`,
+`\\valratio` or `\\valtable`, and the abstract through placeholders in
+paper.toml. Not every emitted value is printed. The counts in the generated
+verification summary come from neither.
 """
 
 # Standard Library
@@ -504,11 +507,11 @@ def check_lean(em):
 def trust_wording_holds(tb):
     """The data behind the trust-flow captions printed in the paper.
 
-    The captions say a certificate-only claim rests on pinned checker
-    output and a written claim is not counted as an exact Lean claim.
-    Check both against the manifest and the bundled transcripts, so the
-    check holds in the repository and in the reader copy, which omits
-    the wording keys.
+    Check that no written claim names a full Lean declaration, and that
+    any certificate-only claim points to pinned checker output. This
+    ledger has no certificate-only claim, so no transcript is read here;
+    check_certificates reads them. The check does not use the wording
+    keys, which the reader copy omits.
     """
     arts = {a['id']: a for a in tb['external_artifacts']}
     for c in tb['claims']:

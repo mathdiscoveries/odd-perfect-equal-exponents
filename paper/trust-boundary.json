@@ -1022,7 +1022,7 @@
     {
       "id": "cert-replay-79-167",
       "path": "certs/check_all.py",
-      "sha256": "8e9b6fe0d5ce4592cca2c7141d3fac9fb9dbac6d0a3dc5c849a48f40999517ea",
+      "sha256": "31edc96bb9c7fc00adb0827ef95cf97084e555500cc7f293dafb535dcaf994b7",
       "input_files": [
         {
           "path": "certs/r79.json",
