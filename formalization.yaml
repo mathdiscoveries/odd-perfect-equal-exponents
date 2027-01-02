@@ -181,6 +181,109 @@ sources:
     location: "Preprint, arXiv:2607.19746v1 (July 2026)"
     relationship: background
     note: "Full text read (arXiv v1, pp. 1-15). Theorem 1 (p. 1) proves that if all even exponents of an odd perfect number N equal 2 except one notable exponent q >= 4, then the notable prime is 3 and q >= 23,000,000,000. Distinct exponent regime from the uniform equal-exponent hypothesis H(r) proved here."
+  - title: "Perfect Numbers in ACL2"
+    authors:
+      - "John Cowles"
+      - "Ruben Gamboa"
+    id: "arXiv:1509.06081"
+    type: paper
+    location: "https://arxiv.org/abs/1509.06081"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Odd perfect numbers of a special form"
+    authors:
+      - "Tomohiro Yamada"
+    id: "https://doi.org/10.4064/cm103-2-13"
+    type: paper
+    location: "Colloquium Mathematicum 103(2) (2005), 303-307"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Lemma 3.1 (p. 305) gives the prime-power form of the counting bound for non-special primes congruent to 1 mod r. Read in full (pp. 303-307). Published/alternate record: arXiv:1706.09341."
+  - title: "Where do odd perfect numbers live?"
+    authors:
+      - "Aldi Nestor de Souza"
+    id: "arXiv:1801.06182"
+    type: paper
+    location: "https://arxiv.org/abs/1801.06182"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "On the number of total prime factors of an odd perfect number"
+    authors:
+      - "Joshua Zelinsky"
+    id: "arXiv:1810.13063"
+    type: paper
+    location: "https://arxiv.org/abs/1810.13063"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "On the third largest prime divisor of an odd perfect number"
+    authors:
+      - "Sean Bibby"
+      - "Pieter Vyncke"
+      - "Joshua Zelinsky"
+    id: "arXiv:1908.09420"
+    type: paper
+    location: "https://arxiv.org/abs/1908.09420"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Explicit sieve estimates and nonexistence of odd multiperfect numbers of a certain form"
+    authors:
+      - "Tomohiro Yamada"
+    id: "arXiv:2103.16936"
+    type: paper
+    location: "https://arxiv.org/abs/2103.16936"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Iterating sum of power divisor function and New equivalence to the Riemann hypothesis"
+    authors:
+      - "Pedro Caceres"
+      - "Zeraoulia Rafik"
+    id: "arXiv:2209.13010"
+    type: paper
+    location: "https://arxiv.org/abs/2209.13010"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Products of Geometric Sums and Prime Exponents in Odd Primitive Nondeficient Numbers"
+    authors:
+      - "Pascal Wallisch"
+    id: "arXiv:2612.17714"
+    type: paper
+    location: "https://arxiv.org/abs/2612.17714"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "A Proof of the Odd Perfect Number Conjecture"
+    authors:
+      - "Simon Davis"
+    id: "arXiv:hep-th/0401052"
+    type: paper
+    location: "https://arxiv.org/abs/hep-th/0401052"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "The non-existence of odd perfect numbers of a certain form"
+    authors:
+      - "Wayne L. McDaniel"
+    id: "doi:10.1007/bf01220877"
+    type: paper
+    location: "https://doi.org/10.1007/bf01220877"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "The non-existence of a certain type of odd perfect number"
+    authors:
+      - "R. J. Levit"
+    id: "doi:10.1090/s0002-9904-1947-08810-8"
+    type: paper
+    location: "https://doi.org/10.1090/s0002-9904-1947-08810-8"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
 
 related_formalizations: []
 

@@ -55,3 +55,14 @@ Generated and checked by AI systems. No human mathematician has yet refereed the
 - **Pascal Ochem and Joshua Zelinsky**, *"On odd perfect numbers with exactly one even exponent greater than 2"* (`https://arxiv.org/abs/2607.19746`) — Full text read (arXiv v1, pp. 1-15). Theorem 1 (p. 1) proves that if all even exponents of an odd perfect number equal 2 except one notable exponent q >= 4, then 3^(23 * 10^9) divides N; distinct exponent regime from the uniform equal-exponent hypothesis H(r) proved here.
 
 Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, `source_sha256` is the pre-export source digest before reader-copy edits, and `dossier_sha256` records the pre-edit dossier digest for Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts and fidelity manifests (`receipt.json`, `fidelity.json`) are reissued on recertification and do not carry `dossier_sha256` entries in `READER_CHECKSUMS.json` (and appear there only when reader-copy sanitization modifies them), so their digests can differ from the printed ones.
+- John Cowles, Ruben Gamboa, "Perfect Numbers in ACL2" ([arXiv:1509.06081](https://arxiv.org/abs/1509.06081)).
+- **Tomohiro Yamada**, *"Odd perfect numbers of a special form"* ([arXiv:1706.09341](https://arxiv.org/abs/1706.09341))
+- Aldi Nestor de Souza, "Where do odd perfect numbers live?" ([arXiv:1801.06182](https://arxiv.org/abs/1801.06182)).
+- Joshua Zelinsky, "On the number of total prime factors of an odd perfect number" ([arXiv:1810.13063](https://arxiv.org/abs/1810.13063)).
+- Sean Bibby, Pieter Vyncke, Joshua Zelinsky, "On the third largest prime divisor of an odd perfect number" ([arXiv:1908.09420](https://arxiv.org/abs/1908.09420)).
+- Tomohiro Yamada, "Explicit sieve estimates and nonexistence of odd multiperfect numbers of a certain form" ([arXiv:2103.16936](https://arxiv.org/abs/2103.16936)).
+- Pedro Caceres, Zeraoulia Rafik, "Iterating sum of power divisor function and New equivalence to the Riemann hypothesis" ([arXiv:2209.13010](https://arxiv.org/abs/2209.13010)).
+- Pascal Wallisch, "Products of Geometric Sums and Prime Exponents in Odd Primitive Nondeficient Numbers" ([arXiv:2612.17714](https://arxiv.org/abs/2612.17714)).
+- Simon Davis, "A Proof of the Odd Perfect Number Conjecture" ([arXiv:hep-th/0401052](https://arxiv.org/abs/hep-th/0401052)).
+- Wayne L. McDaniel, "The non-existence of odd perfect numbers of a certain form" ([doi:10.1007/bf01220877](https://doi.org/10.1007/bf01220877)).
+- R. J. Levit, "The non-existence of a certain type of odd perfect number" ([doi:10.1090/s0002-9904-1947-08810-8](https://doi.org/10.1090/s0002-9904-1947-08810-8)).
